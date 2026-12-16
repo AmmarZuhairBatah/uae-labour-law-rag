@@ -1,0 +1,9 @@
+groq
+python-dotenv
+numpy
+rank-bm25
+model2vec
+snowballstemmer
+pypdf
+streamlit
+pytest

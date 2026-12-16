@@ -1,0 +1,20 @@
+[
+ {"id": "t01", "question": "I'm back at work after having my baby. Am I allowed breaks to breastfeed, and for how long after the birth?", "gold": ["Law Art. 30"], "facts": ["6|six", "hour"]},
+ {"id": "t02", "question": "Is my weekly day off paid, and how many days off a week am I guaranteed?", "gold": ["Law Art. 21"], "facts": ["one|1", "paid"]},
+ {"id": "t03", "question": "Can my salary be paid in US dollars instead of dirhams?", "gold": ["Law Art. 22"], "facts": ["dirham|aed"]},
+ {"id": "t04", "question": "My 16-year-old son got a job. How many hours a day is he allowed to work?", "gold": ["Law Art. 5"], "facts": ["6|six"]},
+ {"id": "t05", "question": "I'm doing a part-time degree. Can I get time off work for my exams, and how many days?", "gold": ["Law Art. 32"], "facts": ["10|ten", "2|two"]},
+ {"id": "t06", "question": "My brother died in an accident at his job site. What compensation does his family get?", "gold": ["Law Art. 37"], "facts": ["24|twenty-four|twenty four", "18,000|18000", "200,000|200000"]},
+ {"id": "t07", "question": "I'm off sick. How quickly do I need to tell my company?", "gold": ["Law Art. 31"], "facts": ["3|three"]},
+ {"id": "t08", "question": "I got fired right after I complained to MOHRE about my employer. How much compensation can a court give me?", "gold": ["Law Art. 47"], "facts": ["3|three", "month"]},
+ {"id": "t09", "question": "My company has told me I'm being let go and I'm working my notice. Can I take time off to go to job interviews?", "gold": ["Law Art. 43"], "facts": ["one|1", "week"]},
+ {"id": "t10", "question": "What is the longest my employer can suspend me without pay as a punishment?", "gold": ["Law Art. 39"], "facts": ["14|fourteen"]},
+ {"id": "t11", "question": "I'm on an 8-month temporary contract. Will I get any end-of-service gratuity?", "gold": ["Reg Art. 30"], "facts": ["one year|1 year|a year"]},
+ {"id": "t12", "question": "If I'm injured at work, does my employer also have to pay my transport to and from the hospital?", "gold": ["Reg Art. 23"], "facts": ["transport"]},
+ {"id": "t13", "question": "Can I put my paternity leave and my annual leave together into one long break?", "gold": ["Reg Art. 21"], "facts": ["combine|combined"]},
+ {"id": "t14", "question": "I was stuck in traffic for two hours because of a storm warning. Does that time count as working time?", "gold": ["Reg Art. 15"], "facts": ["weather"]},
+ {"id": "t15", "question": "My labour case is in court but I'm still working for the same company. Can I claim wages for that time?", "gold": ["Reg Art. 31"], "facts": ["two months|2 months"]},
+ {"id": "t16", "question": "How do I sponsor my parents for a UAE residence visa?", "gold": [], "facts": []},
+ {"id": "t17", "question": "What is the VAT rate in the UAE?", "gold": [], "facts": []},
+ {"id": "t18", "question": "How do I convert my foreign driving licence to a UAE one?", "gold": [], "facts": []}
+]
