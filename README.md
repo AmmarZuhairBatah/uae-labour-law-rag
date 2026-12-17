@@ -31,9 +31,18 @@ Two question sets, each with gold article numbers and key facts checked automati
 - 0 made-up citations; all 5 out-of-scope questions refused.
 - All 7 misses were retrieval misses (everyday words vs the law's wording), which led to the query-rewrite step.
 
-**Retrieval, gold article in top 5 (dev set):** BM25 20/30, embeddings 23/30, hybrid 23/30, hybrid + rewrite: pending (Groq daily limit, added 17 Dec).
+**Retrieval, gold article in top 5 (dev set):** BM25 20/30, embeddings 23/30, hybrid 23/30, hybrid + query rewrite **28/30**.
 
-**Final system on the held-out test set:** pending (Groq daily limit, added 17 Dec).
+**Final system on the held-out test set (15 answerable questions it was never tuned on):**
+
+| | Correct |
+|---|---|
+| RAG (hybrid + rewrite, top 5) | **12/15 (80%)** |
+| Same model, no documents | 7/15 (47%) |
+
+- 0 made-up citations; all 3 out-of-scope questions refused.
+- All 3 misses were search misses, e.g. the unpaid-suspension penalty (Law Art. 39) lost to the near-identical suspension-during-investigation article (Law Art. 40). I checked each miss against the article text: none was a correct answer marked wrong.
+- On this set, query rewrite did not change retrieval (12/15 with and without it); on the dev set it fixed 5 of 7 misses.
 
 See `results/` for every answer.
 
