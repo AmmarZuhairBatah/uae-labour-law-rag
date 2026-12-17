@@ -4,6 +4,8 @@ Ask a question about UAE private-sector employment law in plain English and get 
 
 **Live demo:** https://uae-labour-law-az.streamlit.app/ · Information only, not legal advice.
 
+![The live app answering a gratuity question with article citations](screenshots/live-answer.jpg)
+
 ## Problem
 Workers and HR staff in the UAE often need quick answers (notice periods, leave, gratuity, overtime), but the law is a long PDF and general chatbots answer from memory, sometimes wrongly. On my eval, the same model answering from memory got under half the questions right.
 
